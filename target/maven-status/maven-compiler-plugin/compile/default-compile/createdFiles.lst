@@ -1,0 +1,11 @@
+com\ussd\admin\config\SecurityConfig.class
+com\ussd\admin\config\PrimaryDbConfig.class
+com\ussd\admin\repo\primary\PrimaryRepository.class
+com\ussd\admin\service\UssdCodeSyncService.class
+com\ussd\admin\UssdAdminPanelApplication.class
+com\ussd\admin\config\SecondaryDbConfig.class
+com\ussd\admin\controller\UssdCodeController.class
+com\ussd\admin\repo\secondary\SecondaryRepository.class
+com\ussd\admin\repo\tertiary\TertiaryRepository.class
+com\ussd\admin\model\UssdCode.class
+com\ussd\admin\config\TertiaryDbConfig.class

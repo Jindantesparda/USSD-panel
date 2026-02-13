@@ -1,0 +1,11 @@
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\config\PrimaryDbConfig.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\UssdAdminPanelApplication.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\controller\UssdCodeController.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\config\SecondaryDbConfig.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\repo\primary\PrimaryRepository.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\repo\secondary\SecondaryRepository.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\config\SecurityConfig.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\service\UssdCodeSyncService.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\config\TertiaryDbConfig.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\model\UssdCode.java
+C:\Users\Munya\.gemini\antigravity\scratch\ussd-admin-panel\src\main\java\com\ussd\admin\repo\tertiary\TertiaryRepository.java
